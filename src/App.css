@@ -1,0 +1,35 @@
+/* Animasi sederhana untuk judul agar lebih menarik */
+.hero-text {
+  animation: fadeInDown 1s ease-out;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom shadow untuk form agar terlihat lebih 'deep' */
+.custom-shadow {
+  box-shadow: 0 20px 50px rgba(22, 78, 99, 0.15);
+}
+
+/* Styling tambahan untuk input saat fokus */
+input:focus, textarea:focus {
+  background-color: #ffffff;
+  border-color: #fbcfe8; /* Warna pink-200 */
+}
+
+/* Membuat tombol kirim memiliki efek sedikit bersinar */
+.btn-pinky {
+  transition: all 0.3s ease;
+}
+
+.btn-pinky:hover {
+  box-shadow: 0 0 20px rgba(251, 207, 232, 0.6);
+}
